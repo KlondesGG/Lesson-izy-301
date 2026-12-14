@@ -1,15 +1,20 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Text;
+using Lesson1;
 
-namespace Leason1
+namespace Lesson1
 {
-    public class MMath:Math
+    public class MMath
     {
-        void test()
+        protected virtual void test() 
         {
-            factorial(5);
+
+            
+        }
+        
+  
         }
 
     }
-}
+
