@@ -3,9 +3,9 @@ using System;
 using System.Collections.Generic;
 using System.Text;
 
-namespace Leaspm2
+namespace Lesson2
 {
-    internal class HMath:Leason1.MMath
+    internal class HMath:Lesson1.MMath
     {
         
         
