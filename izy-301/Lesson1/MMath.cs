@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace Leason1
+namespace Lesson1
 {
     public class MMath:Math
     {
